@@ -1,6 +1,7 @@
 **Presentación del proyecto**
 
 * [Presentación del proyecto](https://github.com/MERT-ETSII/ingenia_2023/wiki/Presentaci%C3%B3n)
+* [Composición del repositorio](https://github.com/MERT-ETSII/ingenia_2023/wiki/Composici%C3%B3n-del-repositorio)
 
 **UR**
 
