@@ -1,0 +1,1 @@
+Proyecto desarrollado por los alumnos de la asignatura INGENIA: Diseño de sistemas inteligentes con robots y AGV del Master en Ingeniría Industrial de la ETSII-UPM.
