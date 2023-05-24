@@ -20,6 +20,9 @@ Con las instrucciones ya cargadas en su interior, el AGV se dirigirá a la estac
 
 Para facilitar la comunicación entre el AGV y el UR, se ha diseñado una unidad de control (UC). Es decir, una placa microcontroladora responsable de monitorizar las señales de accionamiento del UR, el principio y fin de la operación de recogida de piezas entre el AGV y el UR; y el estado de los sistemas _UR_ y _AGV_.
 
+![Esquema de la UC](https://github.com/MERT-ETSII/ingenia_2023/assets/62205056/55a7dc0b-ce7d-4cd3-8c1e-34affa2f58ce)
+
+
 El proyecto ha diseñado dos pinzas adaptadas al robot colaborativo UR: una pinza clásica de dos dedos y una pinza neumática con capacidad de inflado y agarre por fricción. La pinza clásica está accionada por un motor de corriente continua, mientras que la pinza neumática funciona a través de un sistema de válvulas de aire comprimido. Ambas pinzas han sido diseñadas desde cero por el equipo 4.Tech y son intercambiables entre sí, favoreciendo el libre funcionamiento de la estación del UR.
 
 ![](./Documentacion/poster_4Tech.png)
