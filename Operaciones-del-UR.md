@@ -32,3 +32,15 @@ Donde $z_c$ vale cero al no considerarse cambios significativos de cota respecto
 El ángulo de orientación $\theta$ se calcula a partir del producto escalar de uno de los vectores directores de las rectas trazadas sobre la marca L con uno de los vectores directores del sistema de referencia global. Es decir:
 
 $Cos\theta=\frac{\vec{u}·\vec{x}}{|u|·|x|}$
+
+
+Donde $\vec{u}$ es el vector director de una de las rectas trazadas sobre la marca L y $\vec{x}$ es el vector director del eje X del sistema de referencia global.
+Con el vector de traslación $\vec{T}$ y el ángulo de giro $\theta$ se puede obtener una matriz TR que defina el cambio de base entre las coordenadas de cada pieza sobre el AGV y las coordenadas en el sistema global:
+
+![Descomposición de la matriz TR](https://github.com/MERT-ETSII/ingenia_2023/assets/62205056/c9c761c5-5924-4de2-ba46-04e0d20124a1)
+
+La operación de este tipo de matrices resulta un tanto compleja, para operaciones que únicamente necesitan del cambio de coordenadas entre dos sistemas de referencia. Por este motivo, aprovechando que se conoce la definición del sistema de referencia global y que el UR10 permite la operación a través de vectores de posición, el cambio de coordenadas entre los sistemas de referencia global y del AGV queda definido por un [Vector de Rodrigues](https://es.wikipedia.org/wiki/F%C3%B3rmula_de_rotaci%C3%B3n_de_Rodrigues) de la forma:
+
+$VR=[\vec{T}_{3x1}, 0, 0, \theta]$
+
+Este vector será compatible con la definición de poses en Polyscope, y simplificará el paso entre ambos sistemas de coordenadas.
