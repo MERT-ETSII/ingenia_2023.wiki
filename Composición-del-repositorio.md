@@ -1,0 +1,7 @@
+# Composición del repositorio
+El repositorio consta de cuatro bloques de programación principales. Cada bloque se corresponde a un equipo diferente y emplea sus propias herramientas de control y programación.
+
+- **Botonera:** Es el dispositivo que emplea el operario para llamar al AGV y encargarle qué misión debe cumplir. Así como también el tipo de piezas que lleva, cuantas son, a dónde debe dirigirse o alguna información que se debe tener en cuenta (material, posición de las piezas y código de errores).
+- **Ensayos:** La pinza clásica está accionada a través de un motor de corriente continua y controlado a través de un driver responsable de regular el flujo de corriente necesario para su apertura y cierre. Este directorio almacena todo el código referente a las pruebas de contacto, control y diseño de este sistema de regulación.
+- **UC:** Este directorio guarda todo el código de la unidad de control. Es decir toda la asignación de responsabilidades y el reparto de operaciones de inspección, comunicación de instrucciones AGV-UR y cambio de registros de ambos dispositivos
+- **UR:** Es todo el código de control del robot colaborativo. Incluye los scripts de operaciones internas como el posicionamiento, el barrido, el cambio de pieza o la carga/descarga de piezas.
