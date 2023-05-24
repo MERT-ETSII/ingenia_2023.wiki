@@ -1,4 +1,6 @@
-Uno de los agentes más involucrados en el transcurso final de la asignatura es el brazo robótico UR10 desarrollado por la compañía Universal Robots. Se trata de un brazo robot colaborativo ideado para ofrecer la posibilidad de estar interactuando continuamente con un operario humano y ayudarle en una gran variedad de tareas. El UR10 se caracteriza por:
+Uno de los agentes más involucrados en el transcurso final de la asignatura es el brazo robótico [UR10](https://www.universal-robots.com/es/productos/robot-ur10/?utm_source=Google&utm_medium=cpc&utm_cja=Expert&utm_leadsource=Paid%20Search&utm_campaign=HQ_ES_Always-On2021&utm_content=textad&utm_term=ur10) desarrollado por la compañía Universal Robots. Se trata de un brazo robot colaborativo ideado para ofrecer la posibilidad de estar interactuando continuamente con un operario humano y ayudarle en una gran variedad de tareas. 
+
+El UR10 se caracteriza por:
 
 - **Flexibilidad:** El UR10 es un robot colaborativo de 6 ejes que puede realizar una amplia variedad de tareas en entornos industriales y de producción.
 - **Alcance y carga útil:** Tiene un alcance de 1300 mm y puede manejar una carga útil de hasta 10 kg. Esto le permite manipular objetos de diferentes tamaños y pesos.
