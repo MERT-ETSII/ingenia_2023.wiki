@@ -1,6 +1,7 @@
 **Presentación del proyecto**
 
 * [Presentación del proyecto](https://github.com/MERT-ETSII/ingenia_2023/wiki/Presentaci%C3%B3n)
+* [Consulta aquí más info sobre la asignatura  INGENIA](http://fabricacion.industriales.upm.es/ingenia/)
 * [Composición del repositorio](https://github.com/MERT-ETSII/ingenia_2023/wiki/Composici%C3%B3n-del-repositorio)
 
 **UR**
